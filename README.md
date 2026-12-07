@@ -39,5 +39,13 @@ Day01/
 - Exploratory Data Analysis.
 - Identifying patterns and anomalies in real-world data.
 
-## Next Step
-Day 02 – Data Preprocessing and Feature Engineering.
+## Next Step: Day 02 – Data Preprocessing & Feature Engineering 🚀
+
+- Performed data preprocessing and cleaning.
+- Handled missing values and duplicate records.
+- Detected and treated outliers using the **Quantile-based approach**.
+- Encoded categorical features using **One-Hot Encoding**.
+- Scaled numerical features (salary) using **StandardScaler**.
+- Split the dataset into training and testing sets using **Train-Test Split**.
+
+Moving one step closer to building a clean, structured, and ML-ready dataset! 📊
