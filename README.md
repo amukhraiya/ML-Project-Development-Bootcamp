@@ -157,3 +157,58 @@ Day03/
 **Day 04 – Advanced Model Development & Hyperparameter Optimization**
 
 Topics: Cross-validation, Bias-Variance Tradeoff, Overfitting, Underfitting, GridSearchCV, RandomizedSearchCV, Feature Importance and Model Optimization.
+# Day 4 – Advanced Model Development & Optimization
+
+## 🎯 Learning Objectives
+
+The objective of Day 4 was to move beyond basic model training and understand how to improve machine learning models through systematic experimentation, evaluation, and optimization.
+
+## 📚 Concepts Covered
+
+### 1. Overfitting and Underfitting
+- Understanding overfitting and underfitting.
+- Identifying the difference between training and testing performance.
+- Understanding the bias-variance trade-off.
+- Learning techniques to improve generalization.
+
+### 2. Cross-Validation
+- Understanding why a single train-test split may not be reliable.
+- Introduction to K-Fold Cross-Validation.
+- Understanding how cross-validation provides a more reliable estimate of model performance.
+
+### 3. Hyperparameter Tuning
+- Understanding parameters vs. hyperparameters.
+- Introduction to GridSearchCV.
+- Introduction to RandomizedSearchCV.
+- Optimizing model configurations to improve predictive performance.
+
+### 4. Feature Importance
+- Understanding which features contribute most to model predictions.
+- Identifying irrelevant or less useful features.
+- Understanding how feature importance helps in model interpretation.
+
+### 5. Data Leakage
+- Understanding data leakage and why it produces misleading evaluation results.
+- Learning how to prevent information from the test dataset leaking into training.
+- Understanding the importance of preprocessing within cross-validation pipelines.
+
+### 6. Handling Imbalanced Datasets
+- Understanding class imbalance.
+- Introduction to class weights and resampling techniques.
+- Understanding why accuracy alone can be misleading.
+
+## 🛠️ Practical Implementation
+
+Working with the CareerLens AI dataset:
+
+- Improved the baseline machine learning model.
+- Experimented with different model configurations.
+- Applied cross-validation to evaluate model stability.
+- Explored hyperparameter optimization.
+- Analyzed feature importance.
+- Compared model performance using appropriate evaluation metrics.
+
+## 📊 Key Takeaways
+
+- A model with high training accuracy is not necessarily a good model.
+- Generalization to unseen
